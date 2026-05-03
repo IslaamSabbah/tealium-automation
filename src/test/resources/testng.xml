@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!--
+    TestNG Suite Configuration
+    Run all features: mvn clean test
+    Run single feature: mvn clean test -Dgroups=registration
+-->
+<suite name="Tealium Ecommerce - Full Regression Suite" verbose="2" parallel="none">
+
+    <test name="F1 - User Registration">
+        <classes>
+            <class name="com.axis.tealium.tests.RegistrationTest"/>
+        </classes>
+    </test>
+
+    <test name="F2 - User Login">
+        <classes>
+            <class name="com.axis.tealium.tests.LoginTest"/>
+        </classes>
+    </test>
+
+    <test name="F3 - Add Product to Cart">
+        <classes>
+            <class name="com.axis.tealium.tests.AddToCartTest"/>
+        </classes>
+    </test>
+
+</suite>
